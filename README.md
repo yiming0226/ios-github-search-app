@@ -5,6 +5,7 @@
 ## 目录
 
 - [功能概览](#功能概览)
+- [功能截图](#功能截图)
 - [运行方式](#运行方式)
 - [规范符合性检查](#规范符合性检查)
 - [架构与分层](#架构与分层)
@@ -35,6 +36,39 @@
 - **EmptyStateView** 统一加载中 / 空状态 UI
 - **ErrorViewFactory** 按 `ServiceError` 差异化错误视图
 - **暗色模式**：全局使用系统语义色（`.label` / `.secondarySystemBackground` 等）
+
+---
+
+## 功能截图
+
+### 搜索用户（torvalds）
+搜索成功后展示用户卡片：头像、bio、followers / following / public repos，以及「查看仓库」按钮。
+
+![搜索用户](docs/screenshots/search-success.png)
+
+### 仓库列表
+展示仓库名、描述、主语言、⭐ 数与相对更新时间；右侧可收藏。
+
+![仓库列表](docs/screenshots/repo-list.png)
+
+### 仓库详情
+展示 full_name、描述、语言、⭐、Fork、更新时间；支持收藏与在 Safari 打开。
+
+![仓库详情](docs/screenshots/repo-detail.png)
+
+### 收藏 Tab
+已收藏仓库列表，显示语言、⭐ 与「来自 xxx」；支持左滑删除。
+
+![收藏 Tab](docs/screenshots/favorites.png)
+
+### 错误兜底
+404：用户不存在时显示「用户 xxx 不存在」。
+
+![404 用户不存在](docs/screenshots/error-404.png)
+
+断网：网络错误的状态
+
+![断网错误](docs/screenshots/error-network.png)
 
 ---
 
