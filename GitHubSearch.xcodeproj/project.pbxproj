@@ -1,0 +1,403 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* AppDelegate.swift */; };
+		A10000000000000000000002 /* GitHubUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* GitHubUser.swift */; };
+		A10000000000000000000003 /* GitHubRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* GitHubRepository.swift */; };
+		A10000000000000000000004 /* ServiceError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* ServiceError.swift */; };
+		A10000000000000000000005 /* GitHubServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* GitHubServiceProtocol.swift */; };
+		A10000000000000000000006 /* GitHubService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* GitHubService.swift */; };
+		A10000000000000000000007 /* FavoritesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* FavoritesStore.swift */; };
+		A10000000000000000000008 /* MockGitHubService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* MockGitHubService.swift */; };
+		A10000000000000000000009 /* UserDefault.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* UserDefault.swift */; };
+		A1000000000000000000000A /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* SearchViewModel.swift */; };
+		A1000000000000000000000C /* FavoritesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* FavoritesViewModel.swift */; };
+		A1000000000000000000000D /* ErrorViewFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* ErrorViewFactory.swift */; };
+		A1000000000000000000001B /* DateFormatter+Relative.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* DateFormatter+Relative.swift */; };
+		A1000000000000000000001C /* ViewModelObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001C /* ViewModelObserver.swift */; };
+		A1000000000000000000001D /* ImageLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001D /* ImageLoader.swift */; };
+		A1000000000000000000001E /* UserSearchCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001E /* UserSearchCache.swift */; };
+		A1000000000000000000001F /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001F /* EmptyStateView.swift */; };
+		A10000000000000000000020 /* UserCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000020 /* UserCardView.swift */; };
+		A10000000000000000000021 /* RepoListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000021 /* RepoListViewController.swift */; };
+		A10000000000000000000022 /* RepoListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000022 /* RepoListViewModel.swift */; };
+		A1000000000000000000000F /* RepositoryTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* RepositoryTableViewCell.swift */; };
+		A10000000000000000000010 /* SearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* SearchViewController.swift */; };
+		A10000000000000000000012 /* FavoritesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* FavoritesViewController.swift */; };
+		A10000000000000000000013 /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* MainTabBarController.swift */; };
+		A10000000000000000000014 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* LaunchScreen.storyboard */; };
+		A10000000000000000000016 /* RepositoryDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* RepositoryDetailViewModel.swift */; };
+		A10000000000000000000017 /* RepositoryDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* RepositoryDetailViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* GitHubUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubUser.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* GitHubRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubRepository.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* ServiceError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceError.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* GitHubServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubServiceProtocol.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* GitHubService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubService.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* FavoritesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesStore.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* MockGitHubService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockGitHubService.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* UserDefault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefault.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* FavoritesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesViewModel.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* ErrorViewFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorViewFactory.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* RepositoryTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryTableViewCell.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* SearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewController.swift; sourceTree = "<group>"; };
+		A20000000000000000000012 /* FavoritesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesViewController.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* MainTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarController.swift; sourceTree = "<group>"; };
+		A20000000000000000000014 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A20000000000000000000015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000016 /* RepositoryDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryDetailViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* RepositoryDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryDetailViewController.swift; sourceTree = "<group>"; };
+		A2000000000000000000001B /* DateFormatter+Relative.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateFormatter+Relative.swift"; sourceTree = "<group>"; };
+		A2000000000000000000001C /* ViewModelObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModelObserver.swift; sourceTree = "<group>"; };
+		A2000000000000000000001D /* ImageLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageLoader.swift; sourceTree = "<group>"; };
+		A2000000000000000000001E /* UserSearchCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSearchCache.swift; sourceTree = "<group>"; };
+		A2000000000000000000001F /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		A20000000000000000000020 /* UserCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserCardView.swift; sourceTree = "<group>"; };
+		A20000000000000000000021 /* RepoListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepoListViewController.swift; sourceTree = "<group>"; };
+		A20000000000000000000022 /* RepoListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepoListViewModel.swift; sourceTree = "<group>"; };
+		A30000000000000000000001 /* GitHubSearch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GitHubSearch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A40000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A50000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000002 /* GitHubSearch */,
+				A50000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A50000000000000000000002 /* GitHubSearch */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* AppDelegate.swift */,
+				A50000000000000000000004 /* Models */,
+				A50000000000000000000005 /* Services */,
+				A50000000000000000000006 /* Utilities */,
+				A50000000000000000000007 /* ViewModels */,
+				A50000000000000000000008 /* Views */,
+				A50000000000000000000009 /* ViewControllers */,
+				A20000000000000000000014 /* LaunchScreen.storyboard */,
+				A20000000000000000000015 /* Info.plist */,
+			);
+			path = GitHubSearch;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A30000000000000000000001 /* GitHubSearch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000002 /* GitHubUser.swift */,
+				A20000000000000000000003 /* GitHubRepository.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000004 /* ServiceError.swift */,
+				A20000000000000000000005 /* GitHubServiceProtocol.swift */,
+				A20000000000000000000006 /* GitHubService.swift */,
+				A20000000000000000000007 /* FavoritesStore.swift */,
+				A2000000000000000000001D /* ImageLoader.swift */,
+				A2000000000000000000001E /* UserSearchCache.swift */,
+				A20000000000000000000008 /* MockGitHubService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000006 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000009 /* UserDefault.swift */,
+				A2000000000000000000001B /* DateFormatter+Relative.swift */,
+				A2000000000000000000001C /* ViewModelObserver.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000007 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000A /* SearchViewModel.swift */,
+				A20000000000000000000022 /* RepoListViewModel.swift */,
+				A2000000000000000000000C /* FavoritesViewModel.swift */,
+				A20000000000000000000016 /* RepositoryDetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000008 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000D /* ErrorViewFactory.swift */,
+				A2000000000000000000001F /* EmptyStateView.swift */,
+				A20000000000000000000020 /* UserCardView.swift */,
+				A2000000000000000000000F /* RepositoryTableViewCell.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000009 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000010 /* SearchViewController.swift */,
+				A20000000000000000000021 /* RepoListViewController.swift */,
+				A20000000000000000000012 /* FavoritesViewController.swift */,
+				A20000000000000000000013 /* MainTabBarController.swift */,
+				A20000000000000000000017 /* RepositoryDetailViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A60000000000000000000001 /* GitHubSearch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000003 /* Build configuration list for PBXNativeTarget "GitHubSearch" */;
+			buildPhases = (
+				A70000000000000000000001 /* Sources */,
+				A40000000000000000000001 /* Frameworks */,
+				A70000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GitHubSearch;
+			productName = GitHubSearch;
+			productReference = A30000000000000000000001 /* GitHubSearch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A90000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A60000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A80000000000000000000001 /* Build configuration list for PBXProject "GitHubSearch" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A50000000000000000000001;
+			productRefGroup = A50000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A60000000000000000000001 /* GitHubSearch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000014 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A70000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* AppDelegate.swift in Sources */,
+				A10000000000000000000002 /* GitHubUser.swift in Sources */,
+				A10000000000000000000003 /* GitHubRepository.swift in Sources */,
+				A10000000000000000000004 /* ServiceError.swift in Sources */,
+				A10000000000000000000005 /* GitHubServiceProtocol.swift in Sources */,
+				A10000000000000000000006 /* GitHubService.swift in Sources */,
+				A10000000000000000000007 /* FavoritesStore.swift in Sources */,
+				A10000000000000000000008 /* MockGitHubService.swift in Sources */,
+				A10000000000000000000009 /* UserDefault.swift in Sources */,
+				A1000000000000000000000A /* SearchViewModel.swift in Sources */,
+				A1000000000000000000000C /* FavoritesViewModel.swift in Sources */,
+				A1000000000000000000000D /* ErrorViewFactory.swift in Sources */,
+				A1000000000000000000000F /* RepositoryTableViewCell.swift in Sources */,
+				A10000000000000000000010 /* SearchViewController.swift in Sources */,
+				A10000000000000000000012 /* FavoritesViewController.swift in Sources */,
+				A10000000000000000000013 /* MainTabBarController.swift in Sources */,
+				A10000000000000000000016 /* RepositoryDetailViewModel.swift in Sources */,
+				A10000000000000000000017 /* RepositoryDetailViewController.swift in Sources */,
+				A1000000000000000000001B /* DateFormatter+Relative.swift in Sources */,
+				A1000000000000000000001C /* ViewModelObserver.swift in Sources */,
+				A1000000000000000000001D /* ImageLoader.swift in Sources */,
+				A1000000000000000000001E /* UserSearchCache.swift in Sources */,
+				A1000000000000000000001F /* EmptyStateView.swift in Sources */,
+				A10000000000000000000020 /* UserCardView.swift in Sources */,
+				A10000000000000000000021 /* RepoListViewController.swift in Sources */,
+				A10000000000000000000022 /* RepoListViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GitHubSearch/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GitHubSearch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GitHubSearch/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GitHubSearch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000000000000000000001 /* Build configuration list for PBXProject "GitHubSearch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000001 /* Debug */,
+				AA0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000003 /* Build configuration list for PBXNativeTarget "GitHubSearch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000003 /* Debug */,
+				AA0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A90000000000000000000001 /* Project object */;
+}
