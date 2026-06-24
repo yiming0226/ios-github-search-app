@@ -1,0 +1,39 @@
+---
+description: iOS GitHub Search homework coding standards
+globs: **/*.swift
+alwaysApply: true
+---
+
+# ios-github-search 项目规范
+
+## 语言与 UI
+- Swift 5.10+
+- UIKit，纯代码布局，使用 NSLayoutConstraint（禁止 SnapKit）
+- 禁止 SwiftUI
+- 禁止写死 frame，Auto Layout 约束必须完整
+- Optional 禁用 `!` 强解包（IBOutlet 除外）
+
+## 架构
+- MVVM：ViewController + ViewModel + Service
+- 一个类一个文件，文件名 = 类名（UpperCamelCase.swift）
+- ViewController 禁止直接调用 URLSession
+- ViewModel 禁止 import UIKit
+
+## 网络
+- URLSession + async/await + Codable
+- 禁止 Alamofire 及其他第三方网络库
+- Service 层使用 enum ServiceError 枚举所有错误 case
+- 禁止 try? 吞异常，必须 do/catch 或 throws 向上传递
+
+## 持久化
+- UserDefaults 存储收藏列表
+- 推荐 @UserDefault Property Wrapper
+
+## 内存与闭包
+- 逃逸闭包必须 [weak self]
+- 禁止 print 调试，使用 os.Logger 或移除
+
+## 禁止项
+- 第三方库（Kingfisher、SnapKit、Alamofire 等）
+- ViewController 直接调 URLSession
+- notifyDataSetChanged 式粗暴刷新（iOS 用 reloadData 可接受，但优先精准更新）
